@@ -1,4 +1,4 @@
-# Problem statement
+# Problem Statement
 
 The problem statement for our project is as follows:
 
@@ -6,12 +6,6 @@ _An insufficient understanding of broadband assets and access to it due to the l
 
 ## Supporting documentation
 
+[Problem statement notes](https://github.com/sewaneedata/broadband/blob/main/pdfs/Problem%20Statement%20Notes.pdf)
 
-[Here are our problem statement notes](https://github.com/sewaneedata/broadband/blob/main/pdfs/Problem%20Statement%20Notes.pdf)
-
-The attached file includes our presentation:
-file:///C:/Users/zrshu/Downloads/Problem%20Statement%20Presentation.pdf
-
-Here are some bullet points
-* Point 1
-* Point 2
+[Problem statement presentation](https://github.com/sewaneedata/broadband/blob/main/pdfs/Problem%20Statement%20Presentation.pdf)
