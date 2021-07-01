@@ -1,1 +1,7 @@
-Welcome to the broadband wiki! This is the home page for the Sewanee DataLab Broadband Access Project! The team members who will be working on this project are Feza Anaise Umutoni, Pravesh Agarwal, and Zach Shunnarah.
+# Broadband Wiki
+This is the home page for the Sewanee DataLab Broadband Access Project!
+
+## Team Members
+* Feza Anaise Umutoni
+* Pravesh Agarwal
+* Zach Shunnarah
