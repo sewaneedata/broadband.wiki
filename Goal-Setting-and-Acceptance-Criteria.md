@@ -1,4 +1,4 @@
-Goal setting and acceptance criteria can be simply described as:
+In simple terms, goal setting and acceptance criteria is:
 
 _A structured, specific set of goals and criteria for evaluating our completion._
 
