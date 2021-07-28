@@ -2,7 +2,7 @@ We interviewed five community members to get their views on broadband accessibil
 
 _President and CEO of Enterprise Center, Debra Socia_
 
-_Executive Director of Rhea Economic and Tourism council, John Bamber_
+_Executive Director of Rhea Economic and Tourism Council, John Bamber_
 
 _President and CEO of Mountain Lakes Chamber of Commerce, Rick Roden_
 
